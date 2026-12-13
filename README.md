@@ -15,6 +15,7 @@ For more information about me, please see here [**vintlin.com**](https://vintlin
 - [Life Count](https://vintlin.com/lifecount/) — A focused, read-only visualization of a life in days, weeks, months, and years.
 - [Brief](https://vintlin.com/brief/) — Turn plain-language product ideas into structured requirement prompts that Claude Code, Codex, and Cursor can act on right away.
 - [Crispy Squishy](https://vintlin.com/crispy-squishy/) — An interactive crispy squishy simulator where you can press, watch cracks form, hear the crunch, and wait for it to bounce back.
+- [PromptBox](https://vintlin.com/prompt-box/) — A tactile 3D hairline prompt archive for reusable agent workflows — browse indexed cards, inspect sources, and copy prompts in one click.
 - [PDF Comparator](https://github.com/VintLin/pdf-comparator) — A PDF diff tool to quickly spot revisions and verify document consistency.
 - [Texts Comparator](https://github.com/VintLin/texts-comparator) — A text comparison tool for quickly pinpointing subtle differences between two similar texts.
 

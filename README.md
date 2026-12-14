@@ -21,15 +21,15 @@ For more information about me, please see here [**vintlin.com**](https://vintlin
 
 ## Featured Skills
 
-A selection of my open-source AI agent skills for HTML presentation decks, web UI design, SVG article illustrations, GitHub README design, Apple-spec app & UI icon design, and Zettelkasten note-taking.
+A selection of my open-source AI agent skills for HTML presentation decks, Zettelkasten note-taking, SVG article illustrations, web UI design, Apple-spec app & UI icon design, and GitHub README design.
 
 | Skill | What it does | Stars |
 | --- | --- | --- |
 | [vint-slides](https://github.com/VintLin/vint-slides) | Generate single-file, offline-ready hairline HTML presentation decks with outline gating, 16 MECE diagram topologies, and 11 semantic WAAPI motion recipes. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-slides?style=flat&label=Stars)](https://github.com/VintLin/vint-slides/stargazers) |
-| [vint-ui-design](https://github.com/VintLin/vint-ui-design) | Build calm, light-first hairline web UIs with unified design tokens and 7 reusable components. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-ui-design?style=flat&label=Stars)](https://github.com/VintLin/vint-ui-design/stargazers) |
-| [vint-draw](https://github.com/VintLin/vint-draw) | Draw self-contained, light-first dual-theme SVG article illustrations based on 16 canonical blueprints. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-draw?style=flat&label=Stars)](https://github.com/VintLin/vint-draw/stargazers) |
-| [vint-readme-design](https://github.com/VintLin/vint-readme-design) | Redesign GitHub READMEs into user-first adoption funnels with deterministic quality auditing. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-readme-design?style=flat&label=Stars)](https://github.com/VintLin/vint-readme-design/stargazers) |
-| [vint-icon-design](https://github.com/VintLin/vint-icon-design) | Design Apple-spec 1024×1024 app icons and 24×24 UI icons with an OKLCH perceptual palette, parametric material compiler, and 1:1 Figma layer-tree engine. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-icon-design?style=flat&label=Stars)](https://github.com/VintLin/vint-icon-design/stargazers) |
 | [vint-zettelkasten](https://github.com/VintLin/vint-zettelkasten) | Convert raw source material into linked Zettelkasten-style Markdown notes, with link maintenance and writing support. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-zettelkasten?style=flat&label=Stars)](https://github.com/VintLin/vint-zettelkasten/stargazers) |
+| [vint-draw](https://github.com/VintLin/vint-draw) | Draw self-contained, light-first dual-theme SVG article illustrations based on 16 canonical blueprints. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-draw?style=flat&label=Stars)](https://github.com/VintLin/vint-draw/stargazers) |
+| [vint-ui-design](https://github.com/VintLin/vint-ui-design) | Build calm, light-first hairline web UIs with unified design tokens and 7 reusable components. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-ui-design?style=flat&label=Stars)](https://github.com/VintLin/vint-ui-design/stargazers) |
+| [vint-icon-design](https://github.com/VintLin/vint-icon-design) | Design Apple-spec 1024×1024 app icons and 24×24 UI icons with an OKLCH perceptual palette, parametric material compiler, and 1:1 Figma layer-tree engine. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-icon-design?style=flat&label=Stars)](https://github.com/VintLin/vint-icon-design/stargazers) |
+| [vint-readme-design](https://github.com/VintLin/vint-readme-design) | Redesign GitHub READMEs into user-first adoption funnels with deterministic quality auditing. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-readme-design?style=flat&label=Stars)](https://github.com/VintLin/vint-readme-design/stargazers) |
 
 [Explore more open-source projects →](https://github.com/VintLin?tab=repositories)

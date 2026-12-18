@@ -22,10 +22,11 @@ For more information about me, please see here [**vintlin.com**](https://vintlin
 
 ## Featured Skills
 
-A selection of my open-source AI agent skills for HTML presentation decks, Zettelkasten note-taking, SVG article illustrations, web UI design, Apple-spec app & UI icon design, and GitHub README design.
+A selection of my open-source AI agent skills for multi-domain evidence-first research, HTML presentation decks, Zettelkasten note-taking, SVG article illustrations, web UI design, Apple-spec app & UI icon design, and GitHub README design.
 
 | Skill | What it does | Stars |
 | --- | --- | --- |
+| [vint-research](https://github.com/VintLin/vint-research) | Evidence-first, progressive-disclosure Agent Skill across 5 research domains with parallel counter-evidence checks, <500-word handoffs, and zero-dependency Python verification scripts. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-research?style=flat&label=Stars)](https://github.com/VintLin/vint-research/stargazers) |
 | [vint-slides](https://github.com/VintLin/vint-slides) | Generate single-file, offline-ready hairline HTML presentation decks with outline gating, 16 MECE diagram topologies, and 11 semantic WAAPI motion recipes. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-slides?style=flat&label=Stars)](https://github.com/VintLin/vint-slides/stargazers) |
 | [vint-zettelkasten](https://github.com/VintLin/vint-zettelkasten) | Convert raw source material into linked Zettelkasten-style Markdown notes, with link maintenance and writing support. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-zettelkasten?style=flat&label=Stars)](https://github.com/VintLin/vint-zettelkasten/stargazers) |
 | [vint-draw](https://github.com/VintLin/vint-draw) | Draw self-contained, light-first dual-theme SVG article illustrations based on 16 canonical blueprints. | [![GitHub Stars](https://img.shields.io/github/stars/VintLin/vint-draw?style=flat&label=Stars)](https://github.com/VintLin/vint-draw/stargazers) |
